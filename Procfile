@@ -1,1 +1,1 @@
-worker: python mbti_bot.py
+worker: python bot.py
