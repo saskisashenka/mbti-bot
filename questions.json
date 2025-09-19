@@ -1,0 +1,560 @@
+[
+  {
+    "id": 1,
+    "question": "Saya merasa energik setelah menghabiskan waktu sendiri.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 2,
+    "question": "Saya merasa bersemangat dan berenergi saat berada di tengah keramaian.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 3,
+    "question": "Saya lebih suka berbicara setelah memikirkan apa yang akan saya katakan.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 4,
+    "question": "Saya suka berbicara dan berinteraksi dengan banyak orang.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 5,
+    "question": "Saya lebih suka mengamati dan mendengarkan daripada menjadi pusat perhatian.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 6,
+    "question": "Saya merasa nyaman saat menjadi pusat perhatian dalam sebuah acara.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 7,
+    "question": "Saya cenderung menyimpan perasaan saya untuk diri sendiri.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 8,
+    "question": "Saya mudah mengekspresikan perasaan saya kepada orang lain.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 9,
+    "question": "Saya lebih suka bekerja sendiri daripada dalam kelompok besar.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 10,
+    "question": "Saya lebih suka bekerja dalam tim dan berkolaborasi dengan orang lain.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 11,
+    "question": "Saya merasa lebih nyaman saat menyelesaikan tugas secara mandiri.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 12,
+    "question": "Saya suka berinteraksi dengan banyak orang dalam berbagai kesempatan.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 13,
+    "question": "Saya cenderung berpikir sebelum berbicara atau bertindak.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 14,
+    "question": "Saya suka spontan berbicara dan bertindak tanpa banyak pertimbangan awal.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 15,
+    "question": "Saya lebih suka menghabiskan waktu sendiri untuk refleksi dan pemikiran.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 16,
+    "question": "Saya merasa hidup dan bersemangat saat berada di tengah keramaian dan interaksi sosial.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 17,
+    "question": "Saya cenderung pendiam dan lebih suka mendengarkan daripada berbicara.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 18,
+    "question": "Saya mudah bergaul dan cepat akrab dengan orang baru.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 19,
+    "question": "Saya lebih suka mengamati situasi daripada langsung terlibat.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 20,
+    "question": "Saya suka menjadi pusat perhatian dan aktif dalam berbagai kegiatan sosial.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 21,
+    "question": "Saya merasa nyaman saat menghabiskan waktu sendiri untuk mengisi ulang energi.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 22,
+    "question": "Saya merasa lebih berenergi saat berinteraksi dengan orang lain.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 23,
+    "question": "Saya cenderung introspektif dan suka merenung tentang diri sendiri.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 24,
+    "question": "Saya lebih memperhatikan fakta dan detail yang nyata daripada teori atau kemungkinan.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 25,
+    "question": "Saya suka memikirkan ide-ide abstrak dan konsep yang belum terbukti.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 26,
+    "question": "Saya lebih suka belajar dari pengalaman langsung daripada dari teori.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 27,
+    "question": "Saya tertarik pada pola dan makna di balik informasi yang saya terima.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 28,
+    "question": "Saya cenderung fokus pada hal-hal yang dapat saya lihat dan rasakan secara langsung.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 29,
+    "question": "Saya suka membayangkan kemungkinan dan masa depan yang belum terjadi.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 30,
+    "question": "Saya mempercayai pengalaman dan fakta daripada intuisi atau firasat.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 31,
+    "question": "Saya sering mencari makna tersembunyi dan hubungan antara hal-hal yang tampak tidak berhubungan.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 32,
+    "question": "Saya lebih suka mengikuti prosedur dan metode yang sudah terbukti efektif.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 33,
+    "question": "Saya suka mengeksplorasi ide-ide baru dan konsep yang inovatif.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 34,
+    "question": "Saya cenderung realistis dan praktis dalam menghadapi masalah sehari-hari.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 35,
+    "question": "Saya suka berpikir tentang kemungkinan dan potensi masa depan.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 36,
+    "question": "Saya memperhatikan detail kecil yang sering diabaikan orang lain.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 37,
+    "question": "Saya suka memikirkan ide-ide besar dan visi jangka panjang.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 38,
+    "question": "Saya lebih suka informasi yang konkret dan jelas daripada yang abstrak dan teoritis.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 39,
+    "question": "Saya tertarik pada konsep dan teori yang mendalam dan kompleks.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 40,
+    "question": "Saya cenderung mengandalkan pengalaman masa lalu dalam mengambil keputusan.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 41,
+    "question": "Saya suka mencari pola dan hubungan yang tidak langsung terlihat.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 42,
+    "question": "Saya lebih suka fakta dan data yang dapat diverifikasi daripada spekulasi.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 43,
+    "question": "Saya sering membayangkan berbagai kemungkinan dan alternatif dalam situasi apapun.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 44,
+    "question": "Saya cenderung praktis dan fokus pada hal-hal yang nyata dan dapat dilakukan.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 45,
+    "question": "Saya suka memikirkan ide-ide baru yang dapat mengubah cara pandang saya.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 46,
+    "question": "Saya memperhatikan hal-hal yang detail dan spesifik dalam pekerjaan saya.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 47,
+    "question": "Saya membuat keputusan berdasarkan logika dan analisis objektif.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 48,
+    "question": "Saya membuat keputusan dengan mempertimbangkan perasaan dan nilai-nilai orang lain.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 49,
+    "question": "Saya lebih suka menyelesaikan masalah dengan cara yang adil dan rasional.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 50,
+    "question": "Saya lebih memperhatikan dampak keputusan saya terhadap orang lain.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 51,
+    "question": "Saya cenderung kritis dan objektif dalam menilai situasi.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 52,
+    "question": "Saya peka terhadap perasaan dan kebutuhan orang lain.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 53,
+    "question": "Saya lebih suka berdebat berdasarkan fakta dan logika daripada perasaan.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 54,
+    "question": "Saya mengutamakan keharmonisan dan hubungan baik dalam membuat keputusan.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 55,
+    "question": "Saya cenderung tegas dan tidak mudah terpengaruh oleh emosi saat mengambil keputusan.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 56,
+    "question": "Saya mudah berempati dan memahami perasaan orang lain.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 57,
+    "question": "Saya suka menganalisis masalah secara logis dan sistematis.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 58,
+    "question": "Saya mengutamakan nilai-nilai kemanusiaan dalam setiap keputusan yang saya buat.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 59,
+    "question": "Saya cenderung objektif dan tidak memihak dalam menilai sesuatu.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 60,
+    "question": "Saya peduli dengan perasaan orang lain dan berusaha menghindari konflik.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 61,
+    "question": "Saya lebih suka membuat keputusan berdasarkan data dan fakta yang ada.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 62,
+    "question": "Saya mempertimbangkan dampak emosional dari keputusan saya terhadap orang lain.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 63,
+    "question": "Saya suka menyelesaikan masalah dengan pendekatan yang logis dan terstruktur.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 64,
+    "question": "Saya mengutamakan hubungan dan perasaan dalam menyelesaikan masalah.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 65,
+    "question": "Saya cenderung tegas dan langsung dalam menyampaikan pendapat.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 66,
+    "question": "Saya lebih suka mendengarkan dan memahami perasaan orang lain sebelum memberi pendapat.",
+    "dimension": "T/F",
+    "direction": "F"
+  },
+  {
+    "id": 67,
+    "question": "Saya suka membuat rencana dan mengatur segala sesuatu dengan teratur.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 68,
+    "question": "Saya lebih suka menjalani hidup dengan spontan dan fleksibel.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 69,
+    "question": "Saya merasa nyaman saat mengikuti jadwal dan rutinitas yang sudah dibuat.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 70,
+    "question": "Saya lebih suka menyesuaikan diri dengan perubahan daripada merencanakan semuanya.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 71,
+    "question": "Saya suka menyelesaikan tugas lebih awal dari tenggat waktu.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 72,
+    "question": "Saya cenderung menunda pekerjaan dan menyelesaikannya di saat terakhir.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 73,
+    "question": "Saya merasa lebih tenang jika segala sesuatu sudah direncanakan dengan baik.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 74,
+    "question": "Saya suka menjalani hidup dengan mengikuti arus dan menyesuaikan diri dengan situasi.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 75,
+    "question": "Saya suka membuat keputusan dan menyelesaikan masalah dengan cepat.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 76,
+    "question": "Saya lebih suka membuka opsi dan menunda keputusan sampai informasi lengkap tersedia.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 77,
+    "question": "Saya merasa puas saat segala sesuatu sudah terorganisir dan terjadwal.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 78,
+    "question": "Saya suka fleksibel dan menyesuaikan diri dengan perubahan mendadak.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 79,
+    "question": "Saya suka membuat daftar tugas dan mengikuti daftar tersebut dengan disiplin.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 80,
+    "question": "Saya lebih suka spontan dan fleksibel dalam menjalani aktivitas sehari-hari.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 81,
+    "question": "Saya merasa nyaman saat mengikuti rutinitas yang sudah saya buat.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 82,
+    "question": "Saya lebih suka menyesuaikan diri dengan perubahan daripada melawan arus.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 83,
+    "question": "Saya cenderung pendiam dan lebih suka mendengarkan daripada berbicara.",
+    "dimension": "I/E",
+    "direction": "I"
+  },
+  {
+    "id": 84,
+    "question": "Saya mudah bergaul dan cepat akrab dengan orang baru.",
+    "dimension": "I/E",
+    "direction": "E"
+  },
+  {
+    "id": 85,
+    "question": "Saya memperhatikan fakta dan detail yang nyata dalam situasi apapun.",
+    "dimension": "S/N",
+    "direction": "S"
+  },
+  {
+    "id": 86,
+    "question": "Saya suka memikirkan ide-ide dan konsep yang abstrak dan teoritis.",
+    "dimension": "S/N",
+    "direction": "N"
+  },
+  {
+    "id": 87,
+    "question": "Saya membuat keputusan dengan mempertimbangkan logika dan keadilan.",
+    "dimension": "T/F",
+    "direction": "T"
+  },
+  {
+    "id": 88,
+    "question": "Saya lebih suka menyelesaikan tugas dengan rencana yang jelas daripada secara spontan.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 89,
+    "question": "Saya merasa nyaman saat menghadapi situasi yang tidak terduga dan berubah-ubah.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 90,
+    "question": "Saya cenderung mengutamakan ketepatan waktu dan disiplin dalam pekerjaan.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 91,
+    "question": "Saya lebih suka fleksibel dan menyesuaikan diri dengan keadaan daripada mengikuti jadwal ketat.",
+    "dimension": "J/P",
+    "direction": "P"
+  },
+  {
+    "id": 92,
+    "question": "Saya suka merencanakan segala sesuatu dengan detail sebelum memulai.",
+    "dimension": "J/P",
+    "direction": "J"
+  },
+  {
+    "id": 93,
+    "question": "Saya lebih suka menjalani hidup dengan spontan dan terbuka terhadap perubahan.",
+    "dimension": "J/P",
+    "direction": "P"
+  }
+]

@@ -1,0 +1,130 @@
+{
+    "INTJ": {
+        "description": "INTJ adalah pemikir strategis yang mandiri dan visioner. Mereka memiliki kemampuan analitis yang tajam dan selalu berusaha merencanakan masa depan dengan detail. INTJ cenderung introvert, lebih suka bekerja sendiri dan fokus pada tujuan jangka panjang. Mereka dikenal sebagai perencana yang efisien dan inovatif, yang mampu melihat gambaran besar sekaligus memperhatikan detail penting.",
+        "strengths": "Kelebihan INTJ meliputi kemampuan berpikir kritis yang mendalam, kemandirian yang kuat, fokus pada tujuan, dan kemampuan memecahkan masalah kompleks dengan pendekatan logis. Mereka juga sangat terorganisir dan memiliki visi yang jelas untuk masa depan, yang membuat mereka unggul dalam perencanaan strategis.",
+        "weaknesses": "Kekurangan INTJ termasuk kecenderungan untuk terlalu kritis terhadap diri sendiri dan orang lain, kesulitan dalam mengekspresikan emosi, serta perfeksionisme yang kadang menghambat kemajuan. Mereka juga bisa tampak dingin atau tidak peka terhadap perasaan orang lain, yang dapat menimbulkan kesalahpahaman dalam hubungan sosial.",
+        "career": "Karir yang cocok untuk INTJ biasanya berada di bidang ilmiah, teknologi, perencanaan strategis, dan manajemen proyek. Contohnya adalah ilmuwan, insinyur, analis data, perencana bisnis, dan arsitek sistem. Mereka unggul dalam pekerjaan yang membutuhkan pemikiran analitis dan perencanaan jangka panjang.",
+        "finance": "Dalam hal keuangan, INTJ cenderung sangat berhati-hati dan terencana. Mereka suka mengelola keuangan dengan disiplin dan membuat keputusan investasi berdasarkan analisis mendalam. Pendekatan mereka yang rasional membantu mereka menghindari risiko yang tidak perlu dan membangun kestabilan finansial.",
+        "romance": "Dalam asmara, INTJ setia dan serius. Mereka mungkin sulit mengekspresikan perasaan secara terbuka, tetapi sangat menghargai kedalaman dan komitmen dalam hubungan. Mereka mencari pasangan yang dapat memahami kebutuhan mereka akan ruang pribadi dan intelektualitas."
+    },
+    "INTP": {
+        "description": "INTP adalah pemikir kreatif dan logis yang suka mengeksplorasi ide dan konsep baru. Mereka sangat tertarik pada teori dan abstraksi, serta senang menganalisis berbagai kemungkinan. INTP cenderung introvert dan lebih suka bekerja secara mandiri dalam lingkungan yang bebas dan fleksibel.",
+        "strengths": "Kelebihan INTP meliputi inovasi, kemampuan analitis yang tajam, objektivitas, dan pemikiran terbuka. Mereka sangat kreatif dalam memecahkan masalah dan mampu melihat berbagai sudut pandang secara mendalam. INTP juga sangat mandiri dan tidak takut untuk mempertanyakan status quo.",
+        "weaknesses": "Kekurangan INTP termasuk kurang fokus pada detail praktis, kecenderungan untuk menunda-nunda, dan kadang terlalu teoritis sehingga sulit mengambil keputusan cepat. Mereka juga bisa tampak kurang peka terhadap perasaan orang lain dan kurang tertarik pada aspek sosial.",
+        "career": "Karir yang cocok untuk INTP biasanya di bidang penelitian, teknologi, filsafat, dan akademisi. Contohnya adalah peneliti, programmer, filsuf, ilmuwan data, dan pengembang perangkat lunak. Mereka unggul dalam pekerjaan yang membutuhkan pemikiran konseptual dan inovasi.",
+        "finance": "Dalam pengelolaan keuangan, INTP cenderung fleksibel dan tidak terlalu terikat pada aturan ketat. Mereka suka bereksperimen dengan berbagai peluang investasi dan cenderung mengambil pendekatan yang rasional namun santai terhadap uang.",
+        "romance": "Dalam hubungan asmara, INTP menyukai hubungan yang didasarkan pada komunikasi intelektual dan kebebasan pribadi. Mereka mungkin sulit berkomitmen secara emosional, tetapi sangat setia jika menemukan pasangan yang memahami kebutuhan mereka akan ruang dan waktu untuk berpikir."
+    },
+    "ENTJ": {
+        "description": "ENTJ adalah pemimpin alami yang tegas, berorientasi hasil, dan visioner. Mereka memiliki kemampuan organisasi yang kuat dan mampu mengarahkan orang lain untuk mencapai tujuan bersama. ENTJ cenderung ekstrovert dan percaya diri dalam mengambil keputusan penting.",
+        "strengths": "Kelebihan ENTJ meliputi kepemimpinan yang kuat, rasa percaya diri, kemampuan organisasi, dan ambisius. Mereka sangat efisien dalam mengelola sumber daya dan mampu memotivasi tim untuk mencapai hasil maksimal. ENTJ juga pandai dalam merencanakan strategi jangka panjang.",
+        "weaknesses": "Kekurangan ENTJ termasuk kecenderungan untuk dominan, kurang sabar terhadap ketidakefisienan, dan sulit menerima kritik. Mereka juga bisa tampak kurang peka terhadap perasaan orang lain dan terlalu fokus pada hasil sehingga mengabaikan aspek emosional.",
+        "career": "Karir yang cocok untuk ENTJ biasanya di bidang manajemen, bisnis, kewirausahaan, dan konsultasi. Contohnya adalah manajer, eksekutif, pengusaha, dan konsultan bisnis. Mereka unggul dalam posisi yang membutuhkan pengambilan keputusan cepat dan kepemimpinan yang tegas.",
+        "finance": "Dalam hal keuangan, ENTJ berani mengambil risiko terukur dan fokus pada pertumbuhan aset. Mereka cenderung membuat rencana keuangan yang ambisius dan berorientasi pada hasil jangka panjang.",
+        "romance": "Dalam asmara, ENTJ loyal dan protektif terhadap pasangan. Namun, mereka kadang terlalu fokus pada karir sehingga perlu belajar menyeimbangkan kehidupan pribadi dan profesional agar hubungan tetap harmonis."
+    },
+    "ENTP": {
+        "description": "ENTP adalah inovator yang energik, suka tantangan, dan kreatif dalam memecahkan masalah. Mereka sangat komunikatif dan senang berdebat untuk menguji ide-ide baru. ENTP cenderung ekstrovert dan mudah beradaptasi dengan perubahan.",
+        "strengths": "Kelebihan ENTP meliputi kreativitas, kemampuan komunikasi yang baik, adaptabilitas, dan penuh ide. Mereka sangat pandai dalam menemukan solusi inovatif dan tidak takut mengambil risiko dalam mengejar peluang baru.",
+        "weaknesses": "Kekurangan ENTP termasuk kurang fokus, mudah bosan, dan suka berdebat yang kadang membuat orang lain merasa tidak nyaman. Mereka juga bisa kurang sabar dalam menyelesaikan detail yang membosankan.",
+        "career": "Karir yang cocok untuk ENTP biasanya di bidang kewirausahaan, hukum, jurnalisme, dan konsultasi kreatif. Contohnya adalah wirausaha, pengacara, jurnalis, dan konsultan inovasi.",
+        "finance": "Dalam pengelolaan keuangan, ENTP suka mencoba peluang baru dan cenderung fleksibel. Mereka tidak terlalu terikat pada aturan ketat dan lebih suka mengambil risiko yang diperhitungkan.",
+        "romance": "Dalam hubungan asmara, ENTP menyukai dinamika dan stimulasi intelektual. Mereka mencari pasangan yang dapat menantang dan menginspirasi mereka secara mental."
+    },
+    "INFJ": {
+        "description": "INFJ adalah pribadi yang idealis, penuh empati, dan berorientasi pada nilai-nilai kemanusiaan. Mereka sangat peduli pada kesejahteraan orang lain dan berusaha membuat dunia menjadi tempat yang lebih baik. INFJ cenderung introvert dan sangat intuitif.",
+        "strengths": "Kelebihan INFJ meliputi empati yang mendalam, intuisi yang kuat, komitmen tinggi, dan kreativitas. Mereka mampu memahami perasaan orang lain dan sering menjadi pendengar yang baik serta pemberi nasihat yang bijaksana.",
+        "weaknesses": "Kekurangan INFJ termasuk terlalu sensitif, mudah stres, dan kadang sulit membuka diri kepada orang lain. Mereka juga bisa terlalu idealis sehingga kecewa jika realita tidak sesuai harapan.",
+        "career": "Karir yang cocok untuk INFJ biasanya di bidang konseling, psikologi, penulisan, dan pekerjaan sosial. Contohnya adalah konselor, psikolog, penulis, dan pekerja sosial.",
+        "finance": "Dalam hal keuangan, INFJ cenderung konservatif dan berhati-hati. Mereka suka merencanakan keuangan dengan matang dan menghindari risiko yang tidak perlu.",
+        "romance": "Dalam asmara, INFJ setia dan penuh perhatian. Mereka mengutamakan kedalaman hubungan dan mencari pasangan yang dapat berbagi nilai dan visi hidup yang sama."
+    },
+    "INFP": {
+        "description": "INFP adalah pribadi yang idealis dan kreatif, sangat menghargai nilai dan makna dalam hidup. Mereka cenderung introvert dan suka mengekspresikan diri melalui seni atau tulisan. INFP sangat setia pada prinsip dan nilai pribadi mereka.",
+        "strengths": "Kelebihan INFP meliputi empati yang tinggi, kreativitas, kesetiaan, dan fleksibilitas. Mereka mampu memahami perasaan orang lain dan sering menjadi pendukung yang baik dalam hubungan.",
+        "weaknesses": "Kekurangan INFP termasuk mudah terpengaruh emosi, kadang terlalu idealis, dan sulit menghadapi kritik. Mereka juga bisa cenderung menghindari konflik dan menunda pengambilan keputusan.",
+        "career": "Karir yang cocok untuk INFP biasanya di bidang penulisan, seni, konseling, dan pendidikan. Contohnya adalah penulis, seniman, konselor, dan guru.",
+        "finance": "Dalam pengelolaan keuangan, INFP cenderung santai dan tidak terlalu fokus pada aspek finansial. Mereka lebih mengutamakan nilai dan makna daripada materi.",
+        "romance": "Dalam asmara, INFP romantis dan penuh perhatian. Mereka mencari hubungan yang bermakna dan mendalam, serta sangat setia pada pasangan."
+    },
+    "ENFJ": {
+        "description": "ENFJ adalah pemimpin yang karismatik dan peduli, mampu menginspirasi orang lain dengan visi dan semangat mereka. Mereka sangat komunikatif dan berorientasi pada hubungan sosial yang harmonis.",
+        "strengths": "Kelebihan ENFJ meliputi empati yang tinggi, kemampuan komunikasi yang baik, organisasi yang terstruktur, dan kemampuan memotivasi orang lain. Mereka sangat peduli pada kesejahteraan orang di sekitar mereka.",
+        "weaknesses": "Kekurangan ENFJ termasuk kecenderungan mengorbankan diri sendiri, sensitif terhadap kritik, dan kadang terlalu mengontrol. Mereka juga bisa merasa stres jika tidak mampu memenuhi harapan orang lain.",
+        "career": "Karir yang cocok untuk ENFJ biasanya di bidang pendidikan, pelatihan, manajemen sumber daya manusia, dan konseling. Contohnya adalah guru, pelatih, manajer HR, dan konselor.",
+        "finance": "Dalam hal keuangan, ENFJ berorientasi pada stabilitas dan keamanan. Mereka suka merencanakan keuangan keluarga dan mengelola sumber daya dengan bijaksana.",
+        "romance": "Dalam asmara, ENFJ setia dan penuh kasih sayang. Mereka mengutamakan keharmonisan dan komunikasi terbuka dalam hubungan."
+    },
+    "ENFP": {
+        "description": "ENFP adalah pribadi yang antusias, kreatif, dan penuh energi dalam menjalin hubungan sosial. Mereka sangat terbuka dan suka mengeksplorasi berbagai kemungkinan dalam hidup.",
+        "strengths": "Kelebihan ENFP meliputi energi yang tinggi, kreativitas, kemampuan komunikasi yang baik, dan optimisme. Mereka sangat pandai membangun hubungan dan menginspirasi orang lain.",
+        "weaknesses": "Kekurangan ENFP termasuk kurang fokus, mudah bosan, dan emosional. Mereka juga bisa terlalu impulsif dan sulit menyelesaikan tugas yang membosankan.",
+        "career": "Karir yang cocok untuk ENFP biasanya di bidang pemasaran, jurnalisme, seni, dan konsultasi kreatif. Contohnya adalah pemasar, jurnalis, seniman, dan konsultan inovasi.",
+        "finance": "Dalam pengelolaan keuangan, ENFP cenderung fleksibel dan suka mencoba hal baru. Mereka tidak terlalu terikat pada aturan ketat dan lebih suka spontanitas.",
+        "romance": "Dalam asmara, ENFP menyukai hubungan yang penuh gairah dan spontan. Mereka mencari pasangan yang dapat berbagi semangat dan petualangan."
+    },
+    "ISTJ": {
+        "description": "ISTJ adalah pribadi yang bertanggung jawab, terorganisir, dan sangat memperhatikan detail. Mereka sangat menghargai tradisi dan aturan, serta berkomitmen pada tugas yang mereka jalani.",
+        "strengths": "Kelebihan ISTJ meliputi disiplin, dapat diandalkan, praktis, dan fokus pada fakta. Mereka sangat teliti dan mampu menyelesaikan tugas dengan efisien dan tepat waktu.",
+        "weaknesses": "Kekurangan ISTJ termasuk kecenderungan kaku, sulit beradaptasi dengan perubahan, dan kurang fleksibel. Mereka juga bisa terlalu fokus pada aturan sehingga kurang kreatif.",
+        "career": "Karir yang cocok untuk ISTJ biasanya di bidang akuntansi, teknik, administrasi, dan hukum. Contohnya adalah akuntan, insinyur, administrator, dan petugas hukum.",
+        "finance": "Dalam hal keuangan, ISTJ sangat berhati-hati dan terencana. Mereka suka mengelola keuangan dengan disiplin dan menghindari risiko yang tidak perlu.",
+        "romance": "Dalam asmara, ISTJ setia dan stabil. Mereka mengutamakan komitmen jangka panjang dan hubungan yang dapat diandalkan."
+    },
+    "ISFJ": {
+        "description": "ISFJ adalah pribadi yang peduli, setia, dan sangat memperhatikan kebutuhan orang lain. Mereka suka membantu dan melindungi orang-orang di sekitar mereka dengan penuh perhatian.",
+        "strengths": "Kelebihan ISFJ meliputi empati, ketelitian, tanggung jawab, dan kesabaran. Mereka sangat peduli pada kesejahteraan orang lain dan mampu bekerja keras untuk memenuhi kebutuhan tersebut.",
+        "weaknesses": "Kekurangan ISFJ termasuk kecenderungan mengorbankan diri sendiri, sulit mengatakan tidak, dan kadang terlalu sensitif terhadap kritik. Mereka juga bisa terlalu konservatif dan takut perubahan.",
+        "career": "Karir yang cocok untuk ISFJ biasanya di bidang perawatan kesehatan, pendidikan, administrasi, dan pekerjaan sosial. Contohnya adalah perawat, guru, administrator, dan pekerja sosial.",
+        "finance": "Dalam pengelolaan keuangan, ISFJ berhati-hati dan konservatif. Mereka suka merencanakan keuangan keluarga dan menghindari risiko yang tidak perlu.",
+        "romance": "Dalam asmara, ISFJ penuh perhatian dan setia. Mereka mengutamakan keharmonisan dan stabilitas dalam hubungan."
+    },
+    "ESTJ": {
+        "description": "ESTJ adalah pemimpin yang tegas, praktis, dan sangat terorganisir. Mereka suka mengatur dan memastikan segala sesuatu berjalan sesuai rencana dan aturan.",
+        "strengths": "Kelebihan ESTJ meliputi kepemimpinan yang kuat, disiplin, efisiensi, dan ketegasan. Mereka sangat baik dalam mengelola sumber daya dan memimpin tim untuk mencapai tujuan.",
+        "weaknesses": "Kekurangan ESTJ termasuk kecenderungan keras kepala, kurang fleksibel, dan kadang kurang peka terhadap perasaan orang lain. Mereka juga bisa terlalu fokus pada aturan dan prosedur.",
+        "career": "Karir yang cocok untuk ESTJ biasanya di bidang manajemen, bisnis, militer, dan administrasi. Contohnya adalah manajer, pengusaha, petugas militer, dan administrator.",
+        "finance": "Dalam hal keuangan, ESTJ berorientasi pada stabilitas dan pengelolaan keuangan yang ketat. Mereka suka merencanakan dan mengontrol pengeluaran dengan cermat.",
+        "romance": "Dalam asmara, ESTJ loyal dan bertanggung jawab. Mereka mengutamakan kestabilan dan komitmen dalam hubungan."
+    },
+    "ESFJ": {
+        "description": "ESFJ adalah pribadi yang ramah, peduli, dan sangat memperhatikan kebutuhan sosial. Mereka suka membantu orang lain dan menjaga keharmonisan dalam lingkungan sosial.",
+        "strengths": "Kelebihan ESFJ meliputi kemampuan sosial yang baik, empati, organisasi, dan sifat suportif. Mereka sangat peduli pada kesejahteraan orang lain dan mampu membangun hubungan yang kuat.",
+        "weaknesses": "Kekurangan ESFJ termasuk kecenderungan mengorbankan diri, sensitif terhadap kritik, dan kadang terlalu bergantung pada pendapat orang lain. Mereka juga bisa sulit menghadapi konflik.",
+        "career": "Karir yang cocok untuk ESFJ biasanya di bidang pendidikan, perawatan kesehatan, layanan pelanggan, dan konseling. Contohnya adalah guru, perawat, manajer layanan pelanggan, dan konselor.",
+        "finance": "Dalam pengelolaan keuangan, ESFJ berhati-hati dan suka merencanakan keuangan keluarga. Mereka mengutamakan keamanan dan stabilitas finansial.",
+        "romance": "Dalam asmara, ESFJ penuh kasih sayang dan perhatian. Mereka mengutamakan keharmonisan dan komunikasi terbuka dalam hubungan."
+    },
+    "ISTP": {
+        "description": "ISTP adalah pribadi yang praktis, mandiri, dan suka memecahkan masalah secara langsung. Mereka sangat adaptif dan mampu menghadapi situasi darurat dengan tenang.",
+        "strengths": "Kelebihan ISTP meliputi kemampuan analitis, ketenangan dalam tekanan, kemandirian, dan pragmatisme. Mereka sangat baik dalam memahami bagaimana sesuatu bekerja dan suka bereksperimen.",
+        "weaknesses": "Kekurangan ISTP termasuk kesulitan mengekspresikan perasaan, kecenderungan menyendiri, dan kurang sabar dengan rutinitas. Mereka juga bisa tampak acuh tak acuh terhadap perasaan orang lain.",
+        "career": "Karir yang cocok untuk ISTP biasanya di bidang teknik, teknologi, penerbangan, dan mekanik. Contohnya adalah teknisi, insinyur, pilot, dan mekanik.",
+        "finance": "Dalam pengelolaan keuangan, ISTP cenderung fleksibel dan pragmatis. Mereka tidak terlalu terikat pada aturan ketat dan lebih suka mengambil keputusan berdasarkan situasi.",
+        "romance": "Dalam asmara, ISTP mandiri dan santai. Mereka mungkin sulit berkomitmen, tetapi sangat setia jika menemukan pasangan yang memahami kebutuhan mereka akan ruang pribadi dan kebebasan."
+    },
+    "ISFP": {
+        "description": "ISFP adalah pribadi yang hangat, artistik, dan sangat menghargai kebebasan pribadi. Mereka cenderung introvert dan menikmati mengekspresikan diri melalui seni atau kegiatan kreatif. ISFP sangat peka terhadap perasaan orang lain dan lingkungan sekitar.",
+        "strengths": "Kelebihan ISFP meliputi empati yang tinggi, kreativitas, sifat santai, dan kepekaan terhadap keindahan. Mereka sangat peduli pada kesejahteraan orang lain dan mampu mengekspresikan perasaan dengan cara yang unik.",
+        "weaknesses": "Kekurangan ISFP termasuk kesulitan mengambil keputusan penting, menghindari konflik, dan kadang terlalu sensitif. Mereka juga bisa kurang tegas dan mudah terpengaruh oleh emosi.",
+        "career": "Karir yang cocok untuk ISFP biasanya di bidang seni, desain, terapi, dan pekerjaan sosial. Contohnya adalah seniman, desainer, terapis, dan pekerja sosial. Mereka unggul dalam pekerjaan yang memungkinkan ekspresi kreatif dan membantu orang lain.",
+        "finance": "Dalam pengelolaan keuangan, ISFP cenderung santai dan tidak terlalu fokus pada aspek finansial. Mereka lebih mengutamakan pengalaman dan nilai-nilai pribadi daripada materi.",
+        "romance": "Dalam asmara, ISFP romantis dan penuh perhatian. Mereka mengutamakan kedekatan emosional dan mencari hubungan yang hangat dan penuh kasih sayang."
+    },
+    "ESTP": {
+        "description": "ESTP adalah pribadi yang energik, spontan, dan suka tantangan. Mereka sangat ekstrovert dan menikmati hidup dengan penuh aksi dan petualangan. ESTP cenderung praktis dan cepat tanggap terhadap situasi di sekitar mereka.",
+        "strengths": "Kelebihan ESTP meliputi keberanian, kemampuan beradaptasi, komunikasi yang baik, dan pragmatisme. Mereka sangat pandai dalam mengambil keputusan cepat dan menyukai pengalaman baru yang menantang.",
+        "weaknesses": "Kekurangan ESTP termasuk kecenderungan impulsif, kurang sabar, dan kadang mengabaikan konsekuensi jangka panjang. Mereka juga bisa kurang memperhatikan perasaan orang lain dalam mengejar tujuan.",
+        "career": "Karir yang cocok untuk ESTP biasanya di bidang kewirausahaan, olahraga, penjualan, dan pekerjaan lapangan. Contohnya adalah pengusaha, atlet, sales, dan petualang. Mereka unggul dalam pekerjaan yang dinamis dan menuntut respons cepat.",
+        "finance": "Dalam pengelolaan keuangan, ESTP suka mengambil risiko dan cenderung spontan. Mereka menikmati kebebasan finansial dan tidak terlalu suka terikat pada aturan ketat.",
+        "romance": "Dalam asmara, ESTP menyukai hubungan yang penuh gairah dan spontan. Mereka mencari pasangan yang dapat mengikuti gaya hidup aktif dan petualangan mereka."
+    },
+    "ESFP": {
+        "description": "ESFP adalah pribadi yang ceria, sosial, dan sangat menikmati momen saat ini. Mereka sangat ekstrovert dan suka berinteraksi dengan orang lain, serta memiliki kemampuan untuk membuat suasana menjadi hidup dan menyenangkan.",
+        "strengths": "Kelebihan ESFP meliputi kemampuan sosial yang tinggi, antusiasme, kepekaan terhadap kebutuhan orang lain, dan spontanitas. Mereka sangat pandai dalam membangun hubungan dan menciptakan lingkungan yang menyenangkan.",
+        "weaknesses": "Kekurangan ESFP termasuk kurang fokus, mudah bosan, dan kadang kurang perencanaan jangka panjang. Mereka juga bisa terlalu mengutamakan kesenangan sehingga mengabaikan tanggung jawab.",
+        "career": "Karir yang cocok untuk ESFP biasanya di bidang hiburan, seni, pendidikan, dan perawatan kesehatan. Contohnya adalah artis, entertainer, guru, dan perawat. Mereka unggul dalam pekerjaan yang melibatkan interaksi sosial dan kreativitas.",
+        "finance": "Dalam pengelolaan keuangan, ESFP cenderung santai dan menikmati hidup. Mereka kurang terencana secara finansial dan lebih suka menghabiskan uang untuk pengalaman dan kesenangan.",
+        "romance": "Dalam asmara, ESFP penuh gairah dan perhatian. Mereka mengutamakan kesenangan bersama dan mencari pasangan yang dapat berbagi semangat hidup mereka."
+    }
+}
